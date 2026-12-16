@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الدولة السعودية الأولى (1727م - 1818م) | إرث وتاريخ</title>
+    <!-- استيراد Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- استيراد الخطوط العربية الأصيلة والعصرية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <!-- مكتبة Tone.js للمؤثرات الصوتية التراثية الهادئة في مشغل الفيديو الوثائقي -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        najd: {
+                            clay: '#B87344',
+                            clayDark: '#9E5A32',
+                            clayDeep: '#7A4222',
+                            sand: '#F7F3EB',
+                            sandDark: '#EFE8D8',
+                            sandBorder: '#DFD3BC',
+                            ink: '#2D221B',
+                            inkMuted: '#5C493C',
+                            olive: '#4D5D3B',
+                            gold: '#C59B4E',
+                            goldLight: '#E2C383'
+                        }
+                    },
+                    fontFamily: {
+                        amiri: ['Amiri', 'serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #F7F3EB;
+            color: #2D221B;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-heritage {
+            font-family: 'Amiri', serif;
+        }
+        /* زخرفة الشرفات والمثلثات النجدية التقليدية */
+        .najdi-pattern-strip {
+            height: 16px;
+            width: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='16' viewBox='0 0 40 16' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 16 L10 4 L20 16 L30 4 L40 16 Z' fill='%23B87344'/%3E%3Ccircle cx='10' cy='12' r='1.5' fill='%23F7F3EB'/%3E%3Ccircle cx='30' cy='12' r='1.5' fill='%23F7F3EB'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+        .najdi-divider {
+            height: 12px;
+            width: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='24' height='12' viewBox='0 0 24 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='12,2 20,10 4,10' fill='none' stroke='%23C59B4E' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='7' r='1' fill='%239E5A32'/%3E%3C/svg%3E");
+            background-repeat: repeat-x;
+        }
+        /* انتقالات ناعمة بين الصفحات */
+        .page-section {
+            display: none;
+            animation: fadeInPage 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .page-section.active {
+            display: block;
+        }
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* شريط التمرير المخصص */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #EFE8D8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B87344;
+            border-radius: 6px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9E5A32;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-najd-clay selection:text-white">
+
+    <!-- الزخرفة العلوية النجدية -->
+    <div class="najdi-pattern-strip bg-najd-sandDark"></div>
+
+    <!-- شريط التنقل العلوي الثابت (Sticky Navbar) -->
+    <header class="sticky top-0 z-40 bg-najd-sand/95 backdrop-blur-md border-b border-najd-sandBorder shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- الشعار والعنوان -->
+                <button onclick="navigateTo('home')" class="flex items-center gap-3 text-right group focus:outline-none">
+                    <div class="w-12 h-12 rounded-xl bg-najd-clayDark flex items-center justify-center text-najd-sand shadow-md group-hover:bg-najd-clay transition-colors">
+                        <!-- أيقونة برج وقصر سلوى SVG -->
+                        <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 32H32V14L28 10L24 14L20 10L16 14L12 10L8 14L4 10V32Z" fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <polygon points="10,20 12,17 14,20" fill="#E2C383"/>
+                            <polygon points="16,20 18,17 20,20" fill="#E2C383"/>
+                            <polygon points="22,20 24,17 26,20" fill="#E2C383"/>
+                            <rect x="15" y="25" width="6" height="7" rx="1" fill="#E2C383"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-heritage text-xl sm:text-2xl font-bold text-najd-ink leading-tight">الدولة السعودية الأولى</span>
+                        <span class="block text-xs sm:text-sm font-medium text-najd-clayDark">١٧٢٧م — ١٨١٨م • إرث الدرعية</span>
+                    </div>
+                </button>
+
+                <!-- قائمة التنقل لسطح المكتب -->
+                <nav class="hidden lg:flex items-center gap-1.5" aria-label="التنقل الرئيسي">
+                    <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all duration-200">
+                        الرئيسية
+                    </button>
+                    <button onclick="navigateTo('timeline')" data-nav="timeline" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all duration-200">
+                        التأسيس والخط الزمني
+                    </button>
+                    <button onclick="navigateTo('architecture')" data-nav="architecture" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all duration-200">
+                        الدرعية والعمارة النجدية
+                    </button>
+                    <button onclick="navigateTo('society')" data-nav="society" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all duration-200">
+                        المجتمع والحياة اليومية
+                    </button>
+                    <button onclick="navigateTo('media')" data-nav="media" class="nav-btn px-4 py-2.5 rounded-xl text-sm font-bold transition-all duration-200">
+                        المعرض المرئي والوثائقي
+                    </button>
+                </nav>
+
+                <!-- زر قائمة الجوال -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl bg-najd-sandDark text-najd-ink hover:bg-najd-clay hover:text-white transition-colors" aria-label="فتح القائمة">
+                    <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- القائمة المنسدلة للجوال -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-najd-sand border-t border-najd-sandBorder px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <button onclick="navigateTo('home')" data-nav="home" class="nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold transition-colors">
+                الرئيسية
+            </button>
+            <button onclick="navigateTo('timeline')" data-nav="timeline" class="nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold transition-colors">
+                التأسيس والخط الزمني
+            </button>
+            <button onclick="navigateTo('architecture')" data-nav="architecture" class="nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold transition-colors">
+                الدرعية والعمارة النجدية
+            </button>
+            <button onclick="navigateTo('society')" data-nav="society" class="nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold transition-colors">
+                المجتمع والحياة اليومية
+            </button>
+            <button onclick="navigateTo('media')" data-nav="media" class="nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold transition-colors">
+                المعرض المرئي والوثائقي
+            </button>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي للصفحات الخمس -->
+    <main class="flex-grow">
+
+        <!-- ========================================================= -->
+        <!-- 1. الصفحة الرئيسية (HOME)                                 -->
+        <!-- ========================================================= -->
+        <section id="page-home" class="page-section active">
+            <!-- القسم الافتتاحي (Hero Section) -->
+            <div class="relative bg-najd-sandDark/70 border-b border-najd-sandBorder overflow-hidden">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                        <!-- النص التعريفي -->
+                        <div class="lg:col-span-6 space-y-6 text-right">
+                            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-najd-clay/15 border border-najd-clay/30 text-najd-clayDark text-sm font-bold">
+                                <span class="w-2 h-2 rounded-full bg-najd-olive"></span>
+                                <span>منصة تعليمية وتراثية • يوم التأسيس ١٧٢٧م</span>
+                            </div>
+
+                            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-najd-ink leading-tight">
+                                الدولة السعودية الأولى
+                                <span class="block text-2xl sm:text-3xl text-najd-clayDark mt-2 font-normal">(١٧٢٧م — ١٨١٨م)</span>
+                            </h1>
+
+                            <p class="text-base sm:text-lg text-najd-inkMuted leading-relaxed">
+                                انطلقت ملحمة البناء والوحدة من قلب الجزيرة العربية في <strong class="text-najd-ink">الدرعية</strong> على ضفاف وادي حنيفة، حين وضع الإمام <strong class="text-najd-ink">محمد بن سعود</strong> عام ١١٣٩هـ (١٧٢٧م) الأساس المتين لدولةٍ أرست الأمن والاستقرار، وأحيت العلم والعمارة والحضارة في ربوع نجد والجزيرة العربية.
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-4 pt-2">
+                                <button onclick="navigateTo('timeline')" class="px-6 py-3.5 rounded-xl bg-najd-clayDark hover:bg-najd-clay text-white font-bold shadow-md hover:shadow-lg transition-all flex items-center gap-2">
+                                    <span>استكشف التأسيس والخط الزمني</span>
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
+                                    </svg>
+                                </button>
+                                <button onclick="scrollToHomeVideo()" class="px-6 py-3.5 rounded-xl bg-najd-sand hover:bg-white text-najd-ink border border-najd-sandBorder font-bold transition-all flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-najd-olive" fill="currentColor" viewBox="0 0 20 20">
+                                        <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                                    </svg>
+                                    <span>شاهد الفيلم التعريفي</span>
+                                </button>
+                            </div>
+
+                            <!-- إحصائيات تاريخية سريعة -->
+                            <div class="grid grid-cols-3 gap-4 pt-6 border-t border-najd-sandBorder">
+                                <div>
+                                    <span class="block font-heritage text-2xl sm:text-3xl font-bold text-najd-clayDark">١٧٢٧م</span>
+                                    <span class="text-xs sm:text-sm text-najd-inkMuted">سنة التأسيس (١١٣٩هـ)</span>
+                                </div>
+                                <div>
+                                    <span class="block font-heritage text-2xl sm:text-3xl font-bold text-najd-olive">الدرعية</span>
+                                    <span class="text-xs sm:text-sm text-najd-inkMuted">العاصمة وقلب الدولة</span>
+                                </div>
+                                <div>
+                                    <span class="block font-heritage text-2xl sm:text-3xl font-bold text-najd-gold">٤ أئمة</span>
+                                    <span class="text-xs sm:text-sm text-najd-inkMuted">قادوا مسيرة البناء</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- لوحة فنية عالية الدقة لمعمار الدرعية وقصر سلوى -->
+                        <div class="lg:col-span-6">
+                            <div class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white bg-najd-sand">
+                                <div id="hero-artwork-container" class="w-full aspect-[4/3]"></div>
+                                <div class="bg-najd-ink/90 text-najd-sand px-5 py-3.5 flex items-center justify-between text-xs sm:text-sm">
+                                    <span>قصر سلوى التاريخي — حي الطريف بالدرعية</span>
+                                    <span class="text-najd-goldLight font-bold">طراز العمارة النجدية</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- قسم الفيديو التعريفي (Video Showcase) -->
+            <div id="home-video-section" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+                    <span class="text-najd-clayDark font-bold text-sm tracking-wide">عرض مرئي وثائقي</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-najd-ink">رحلة في تاريخ الدولة السعودية الأولى</h2>
+                    <p class="text-najd-inkMuted text-base sm:text-lg leading-relaxed">
+                        عرض بصري تفاعلي يستعرض نشأة الدرعية على ضفاف وادي حنيفة، وتوحيد البلاد على يد الإمام محمد بن سعود، وازدهار العمارة الطينية النجدية.
+                    </p>
+                </div>
+
+                <!-- مشغل الفيديو التفاعلي المتكامل (يعمل 100% عبر Canvas + Web Audio) -->
+                <div class="bg-najd-ink rounded-2xl overflow-hidden shadow-2xl border-2 border-najd-gold/40">
+                    <!-- شاشة العرض المرئي -->
+                    <div class="relative w-full aspect-video bg-[#1E1611] overflow-hidden">
+                        <canvas id="home-video-canvas" class="w-full h-full block"></canvas>
+
+                        <!-- شارة المشهد الحالي أعلى اليمين -->
+                        <div class="absolute top-4 right-4 bg-najd-ink/80 backdrop-blur-sm border border-najd-gold/40 text-najd-sand px-4 py-1.5 rounded-xl text-xs sm:text-sm flex items-center gap-2">
+                            <span id="home-video-live-dot" class="w-2.5 h-2.5 rounded-full bg-najd-gold"></span>
+                            <span id="home-video-scene-title">المشهد ١: نشأة الدرعية ووادي حنيفة</span>
+                        </div>
+
+                        <!-- زر التشغيل الكبير في المنتصف عند التوقف -->
+                        <button id="home-video-center-play" onclick="toggleHomeVideo()" class="absolute inset-0 flex items-center justify-center bg-black/35 hover:bg-black/25 transition-all group" aria-label="تشغيل الفيديو">
+                            <div class="w-20 h-20 rounded-full bg-najd-clayDark/95 group-hover:bg-najd-clay group-hover:scale-105 text-white flex items-center justify-center shadow-2xl border-2 border-najd-goldLight transition-all">
+                                <svg class="w-9 h-9 mr-1" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+                                </svg>
+                            </div>
+                        </button>
+
+                        <!-- شريط الترجمة الوثائقية أسفل الشاشة -->
+                        <div class="absolute bottom-3 inset-x-4 sm:inset-x-12 text-center pointer-events-none">
+                            <p id="home-video-subtitle" class="inline-block bg-black/75 text-najd-sand px-4 py-2 rounded-xl text-xs sm:text-base font-medium border border-white/10">
+                                اضغط على زر التشغيل لبدء الرحلة الوثائقية في تاريخ الدولة السعودية الأولى
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- شريط التحكم بالمشغل -->
+                    <div class="bg-[#231914] px-4 sm:px-6 py-4 text-najd-sand space-y-3">
+                        <!-- شريط التقدم التفاعلي -->
+                        <div class="flex items-center gap-3">
+                            <span id="home-video-time-current" class="text-xs font-mono text-najd-goldLight w-10 text-center">00:00</span>
+                            <input id="home-video-seek" type="range" min="0" max="100" value="0" oninput="seekHomeVideo(this.value)" class="flex-grow accent-najd-clay h-2 bg-najd-inkMuted/40 rounded-lg cursor-pointer">
+                            <span class="text-xs font-mono text-najd-sand/70 w-10 text-center">00:45</span>
+                        </div>
+
+                        <!-- أزرار التحكم -->
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div class="flex items-center gap-2">
+                                <button onclick="toggleHomeVideo()" id="home-video-play-btn" class="px-4 py-2 rounded-xl bg-najd-clayDark hover:bg-najd-clay text-white text-sm font-bold flex items-center gap-2 transition-colors">
+                                    <span id="home-video-btn-icon">▶</span>
+                                    <span id="home-video-btn-text">تشغيل</span>
+                                </button>
+                                <button onclick="skipHomeVideo(-10)" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-medium transition-colors" title="تأخير ١٠ ثوانٍ">
+                                    ↺ ١٠ث
+                                </button>
+                                <button onclick="skipHomeVideo(10)" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs sm:text-sm font-medium transition-colors" title="تقديم ١٠ ثوانٍ">
+                                    ١٠ث ↻
+                                </button>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <button onclick="toggleHomeAudio()" id="home-audio-btn" class="px-3.5 py-2 rounded-xl bg-najd-olive/80 hover:bg-najd-olive text-white text-xs sm:text-sm font-medium flex items-center gap-1.5 transition-colors">
+                                    <span id="home-audio-icon">🔊</span>
+                                    <span id="home-audio-label">موسيقى تراثية: مفعلة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="najdi-divider max-w-5xl mx-auto opacity-70"></div>
+
+            <!-- قسم البطاقات التعريفية الأربع للصفحات الفرعية -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+                <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+                    <span class="text-najd-olive font-bold text-sm">أقسام الموسوعة</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-najd-ink">استكشف فصول الدولة السعودية الأولى</h2>
+                    <p class="text-najd-inkMuted">اختر أحد الأقسام الأربعة للتعمق في التاريخ، العمارة، المجتمع، والوثائق المرئية.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- بطاقة ١: التأسيس والخط الزمني -->
+                    <div onclick="navigateTo('timeline')" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="h-44 bg-najd-sandDark overflow-hidden relative" id="card-thumb-timeline"></div>
+                        <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                            <div>
+                                <span class="text-xs font-bold text-najd-clayDark bg-najd-clay/10 px-2.5 py-1 rounded-lg">١٤٤٦م — ١٨١٨م</span>
+                                <h3 class="text-xl font-bold text-najd-ink mt-2 group-hover:text-najd-clayDark transition-colors">التأسيس والخط الزمني</h3>
+                                <p class="text-sm text-najd-inkMuted mt-1.5 leading-relaxed">
+                                    تسلسل زمني تفاعلي يوثق نشأة الدرعية، التأسيس عام ١٧٢٧م، وعهد الأئمة الأربعة حتى عام ١٨١٨م.
+                                </p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-bold text-najd-clayDark">
+                                <span>تصفح الخط الزمني</span>
+                                <span>←</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة ٢: الدرعية والعمارة النجدية -->
+                    <div onclick="navigateTo('architecture')" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="h-44 bg-najd-sandDark overflow-hidden relative" id="card-thumb-architecture"></div>
+                        <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                            <div>
+                                <span class="text-xs font-bold text-najd-olive bg-najd-olive/10 px-2.5 py-1 rounded-lg">حي الطريف وقصر سلوى</span>
+                                <h3 class="text-xl font-bold text-najd-ink mt-2 group-hover:text-najd-clayDark transition-colors">الدرعية والعمارة النجدية</h3>
+                                <p class="text-sm text-najd-inkMuted mt-1.5 leading-relaxed">
+                                    أسرار البناء بالطين واللبن، الفرجات المثلثة، الزخارف الجصية، وتأقلم القصور مع بيئة نجد.
+                                </p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-bold text-najd-clayDark">
+                                <span>استكشف العمارة</span>
+                                <span>←</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة ٣: المجتمع والحياة اليومية -->
+                    <div onclick="navigateTo('society')" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="h-44 bg-najd-sandDark overflow-hidden relative" id="card-thumb-society"></div>
+                        <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                            <div>
+                                <span class="text-xs font-bold text-najd-gold bg-najd-gold/15 px-2.5 py-1 rounded-lg">ثقافة وعلوم وتجارة</span>
+                                <h3 class="text-xl font-bold text-najd-ink mt-2 group-hover:text-najd-clayDark transition-colors">المجتمع والحياة اليومية</h3>
+                                <p class="text-sm text-najd-inkMuted mt-1.5 leading-relaxed">
+                                    الحياة في وادي حنيفة، سوق الموسم التجاري، الكتاتيب والعلوم، وقيم الكرم والضيافة العربية.
+                                </p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-bold text-najd-clayDark">
+                                <span>تعرف على المجتمع</span>
+                                <span>←</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- بطاقة ٤: المعرض المرئي والوثائقي -->
+                    <div onclick="navigateTo('media')" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                        <div class="h-44 bg-najd-sandDark overflow-hidden relative" id="card-thumb-media"></div>
+                        <div class="p-5 flex-grow flex flex-col justify-between space-y-4">
+                            <div>
+                                <span class="text-xs font-bold text-najd-clayDark bg-najd-clay/10 px-2.5 py-1 rounded-lg">فصول وثائقية وصور</span>
+                                <h3 class="text-xl font-bold text-najd-ink mt-2 group-hover:text-najd-clayDark transition-colors">المعرض المرئي والوثائقي</h3>
+                                <p class="text-sm text-najd-inkMuted mt-1.5 leading-relaxed">
+                                    مشغل وثائقي متعدد الفصول مع معرض صور مصنف وقابل للتكبير يروي تفاصيل الحقبة.
+                                </p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-sm font-bold text-najd-clayDark">
+                                <span>دخول المعرض المرئي</span>
+                                <span>←</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 2. الصفحة الأولى: التأسيس والخط الزمني (TIMELINE)         -->
+        <!-- ========================================================= -->
+        <section id="page-timeline" class="page-section">
+            <div class="bg-najd-sandDark/80 border-b border-najd-sandBorder py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-najd-clayDark font-bold text-sm">المحطات التاريخية</span>
+                    <h1 class="text-3xl sm:text-5xl font-bold text-najd-ink mt-1">التأسيس والخط الزمني</h1>
+                    <p class="text-najd-inkMuted mt-3 max-w-3xl text-base sm:text-lg">
+                        تتبع المسيرة التاريخية للدولة السعودية الأولى منذ وضع اللبنات الأولى للدرعية عام ١٤٤٦م، مروراً بيوم التأسيس عام ١٧٢٧م، وصولاً إلى عهود الأئمة الأربعة.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+                <!-- شريط اختيار السنوات التفاعلي -->
+                <div class="mb-10">
+                    <p class="text-sm font-bold text-najd-inkMuted mb-3">اختر المحطة الزمنية لعرض تفاصيلها:</p>
+                    <div id="timeline-selector" class="flex flex-wrap gap-2.5">
+                        <!-- يتم توليد الأزرار عبر JS -->
+                    </div>
+                </div>
+
+                <!-- بطاقة العرض التفصيلي للمحطة المختارة -->
+                <div id="timeline-detail-card" class="bg-white rounded-2xl border border-najd-sandBorder shadow-lg overflow-hidden mb-14">
+                    <!-- يتم تحديث المحتوى ديناميكياً -->
+                </div>
+
+                <!-- الخط الزمني الكامل (Vertical Timeline) -->
+                <div class="relative border-r-4 border-najd-clay/40 mr-4 sm:mr-8 space-y-10 pr-6 sm:pr-10" id="timeline-vertical-list">
+                    <!-- يتم توليد القائمة الكاملة عبر JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 3. الصفحة الثانية: الدرعية والعمارة النجدية (ARCHITECTURE)-->
+        <!-- ========================================================= -->
+        <section id="page-architecture" class="page-section">
+            <div class="bg-najd-sandDark/80 border-b border-najd-sandBorder py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-najd-olive font-bold text-sm">الهوية العمرانية</span>
+                    <h1 class="text-3xl sm:text-5xl font-bold text-najd-ink mt-1">الدرعية والعمارة النجدية</h1>
+                    <p class="text-najd-inkMuted mt-3 max-w-3xl text-base sm:text-lg">
+                        تجسد الدرعية وحي الطريف وقصر سلوى قمة النضج الهندسي للعمارة الطينية في نجد، حيث تناغمت المواد الطبيعية مع المناخ الصحراوي لإنتاج تحف معمارية خالدة.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+                <!-- قسم تعريفي بحي الطريف وقصر سلوى -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white p-6 sm:p-8 rounded-2xl border border-najd-sandBorder shadow-sm">
+                    <div class="lg:col-span-6 space-y-4">
+                        <span class="inline-block px-3 py-1 rounded-lg bg-najd-gold/15 text-najd-clayDark text-xs font-bold">موقع تراث عالمي • اليونسكو</span>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-najd-ink">حي الطريف وقصر سلوى: قلب الحكم والإدارة</h2>
+                        <p class="text-najd-inkMuted leading-relaxed">
+                            تأسس حي الطريف في القرن الخامس عشر الميلادي، وأصبح في عهد الدولة السعودية الأولى مركز الحكم ومقر إقامة الأئمة. يتوسطه <strong>قصر سلوى</strong> الذي بدأ بناءه الإمام محمد بن سعود واستكمله أبناؤه وأحفاده، متميزاً بجدرانه الطينية السميكة وأبراجه الشاهقة وإطلالته المباشرة على وادي حنيفة.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4 pt-2">
+                            <div class="p-3.5 rounded-xl bg-najd-sand">
+                                <h4 class="font-bold text-najd-ink text-sm">العزل الحراري الطبيعي</h4>
+                                <p class="text-xs text-najd-inkMuted mt-1">جدران الطين واللبن تحافظ على اعتدال الحرارة صيفاً ودفء المكان شتاءً.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-najd-sand">
+                                <h4 class="font-bold text-najd-ink text-sm">مواد البناء المحلية</h4>
+                                <p class="text-xs text-najd-inkMuted mt-1">الطين المخلوط بالتبن، الحجر الجيري، جذوع الأثل، وسعف النخيل.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6">
+                        <div class="rounded-2xl overflow-hidden border border-najd-sandBorder shadow-md" id="arch-featured-artwork"></div>
+                    </div>
+                </div>
+
+                <!-- معرض العناصر المعمارية النجدية -->
+                <div>
+                    <div class="mb-8">
+                        <h2 class="text-2xl sm:text-3xl font-bold text-najd-ink">معرض العناصر المعمارية النجدية</h2>
+                        <p class="text-najd-inkMuted mt-1">اضغط على أي عنصر معماري لمعاينته بالحجم الكبير وقراءة وظيفته الهندسية والبيئية.</p>
+                    </div>
+
+                    <div id="arch-gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- يتم توليد بطاقات المعرض المعماري عبر JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 4. الصفحة الثالثة: المجتمع والحياة اليومية (SOCIETY)      -->
+        <!-- ========================================================= -->
+        <section id="page-society" class="page-section">
+            <div class="bg-najd-sandDark/80 border-b border-najd-sandBorder py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-najd-gold font-bold text-sm">الإنسان والمكان</span>
+                    <h1 class="text-3xl sm:text-5xl font-bold text-najd-ink mt-1">المجتمع والحياة اليومية</h1>
+                    <p class="text-najd-inkMuted mt-3 max-w-3xl text-base sm:text-lg">
+                        أثمر الاستقرار والأمن اللذان أرستهما الدولة السعودية الأولى عن نهضة شاملة في الزراعة والتجارة والتعليم، وترابط اجتماعي أصيل يعكس قيم الكرم والضيافة.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-12">
+                <!-- بطاقات محاور الحياة اليومية -->
+                <div id="society-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- يتم توليد البطاقات عبر JS -->
+                </div>
+
+                <!-- قسم تفاعلي: المجلس النجدي والضيافة -->
+                <div class="bg-najd-ink text-najd-sand rounded-2xl p-6 sm:p-10 shadow-xl border border-najd-gold/30">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <span class="text-najd-goldLight text-sm font-bold">تقاليد أصيلة</span>
+                            <h2 class="text-2xl sm:text-4xl font-bold">المجلس والقهوة السعودية: رمز الكرم والتآخي</h2>
+                            <p class="text-najd-sand/85 leading-relaxed">
+                                شكّل المجلس النجدي (القهوة أو الديوانية) نواة الحياة الاجتماعية في الدرعية؛ حيث يجتمع الأهالي والضيوف والمسافرون لتبادل الأخبار والعلوم وحل الخلافات بروح الأخوة. وتُقدّم القهوة السعودية الممزوجة بالهيل والزعفران مع التمر كأسمى مظاهر الترحيب والإكرام.
+                            </p>
+                            <div class="flex flex-wrap gap-3 pt-2">
+                                <span class="px-3.5 py-1.5 rounded-xl bg-white/10 text-najd-goldLight text-xs font-bold">إكرام الضيف وعابر السبيل</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-white/10 text-najd-goldLight text-xs font-bold">التكافل الاجتماعي</span>
+                                <span class="px-3.5 py-1.5 rounded-xl bg-white/10 text-najd-goldLight text-xs font-bold">الشورى وحل النزاعات</span>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="rounded-2xl overflow-hidden border-2 border-najd-gold/40 bg-najd-sand" id="society-majlis-artwork"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- 5. الصفحة الرابعة: المعرض المرئي والوثائقي (MEDIA HUB)    -->
+        <!-- ========================================================= -->
+        <section id="page-media" class="page-section">
+            <div class="bg-najd-sandDark/80 border-b border-najd-sandBorder py-12">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <span class="text-najd-clayDark font-bold text-sm">الأرشيف المرئي</span>
+                    <h1 class="text-3xl sm:text-5xl font-bold text-najd-ink mt-1">المعرض المرئي والوثائقي</h1>
+                    <p class="text-najd-inkMuted mt-3 max-w-3xl text-base sm:text-lg">
+                        شاهد الفصول الوثائقية التفاعلية وتصفح معرض الصور واللوحات التراثية المصنفة مع إمكانية التكبير وقراءة الشروحات التاريخية.
+                    </p>
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+                <!-- القسم الأول: المشغل الوثائقي متعدد الفصول -->
+                <div class="bg-white rounded-2xl border border-najd-sandBorder shadow-lg overflow-hidden">
+                    <div class="p-6 border-b border-najd-sandBorder flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <h2 class="text-2xl font-bold text-najd-ink">السلسلة الوثائقية: قصة الدولة السعودية الأولى</h2>
+                            <p class="text-sm text-najd-inkMuted">اختر أحد الفصول الأربعة أدناه لتشغيل المشهد المرئي الخاص به</p>
+                        </div>
+                        <span id="doc-chapter-badge" class="px-3.5 py-1.5 rounded-xl bg-najd-clay/15 text-najd-clayDark text-xs font-bold">
+                            الفصل ١ من ٤
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12">
+                        <!-- شاشة العرض -->
+                        <div class="lg:col-span-8 bg-[#1E1611] flex flex-col">
+                            <div class="relative aspect-video w-full overflow-hidden">
+                                <canvas id="doc-video-canvas" class="w-full h-full block"></canvas>
+                                <div class="absolute bottom-3 inset-x-4 text-center pointer-events-none">
+                                    <p id="doc-video-caption" class="inline-block bg-black/75 text-najd-sand px-4 py-2 rounded-xl text-xs sm:text-sm border border-white/10">
+                                        الفصل الأول: التأسيس والانطلاقة من الدرعية عام ١٧٢٧م
+                                    </p>
+                                </div>
+                            </div>
+                            <!-- تحكم المشغل -->
+                            <div class="bg-[#231914] px-5 py-3.5 flex flex-wrap items-center justify-between gap-3 text-najd-sand">
+                                <div class="flex items-center gap-2">
+                                    <button onclick="toggleDocPlay()" id="doc-play-btn" class="px-4 py-2 rounded-xl bg-najd-clayDark hover:bg-najd-clay text-white text-sm font-bold transition-colors">
+                                        ⏸ إيقاف مؤقت
+                                    </button>
+                                    <button onclick="restartDocChapter()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-medium">
+                                        إعادة الفصل
+                                    </button>
+                                </div>
+                                <div class="flex items-center gap-2 flex-grow max-w-xs">
+                                    <div class="w-full bg-white/15 h-2 rounded-full overflow-hidden">
+                                        <div id="doc-progress-bar" class="bg-najd-gold h-full w-0 transition-all duration-200"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- قائمة الفصول الأربعة -->
+                        <div class="lg:col-span-4 bg-najd-sand/60 p-4 sm:p-5 space-y-3 border-t lg:border-t-0 lg:border-r border-najd-sandBorder">
+                            <h3 class="font-bold text-najd-ink text-base mb-2">فصول الفيلم الوثائقي</h3>
+                            <div id="doc-chapters-list" class="space-y-2.5">
+                                <!-- يتم التوليد عبر JS -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- القسم الثاني: معرض الصور المصنف (Photo Gallery with Lightbox) -->
+                <div>
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                        <div>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-najd-ink">معرض اللوحات والصور التراثية</h2>
+                            <p class="text-najd-inkMuted text-sm mt-1">صفّ المعرض حسب الفئة واضغط على أي صورة لعرضها بالحجم الكامل.</p>
+                        </div>
+
+                        <!-- أزرار تصفية الفئات -->
+                        <div class="flex flex-wrap gap-2" id="gallery-filter-btns">
+                            <button onclick="filterMediaGallery('all')" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-najd-clayDark text-white">الكل</button>
+                            <button onclick="filterMediaGallery('palaces')" data-filter="palaces" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-najd-ink border border-najd-sandBorder hover:bg-najd-sandDark">العمارة والقصور</button>
+                            <button onclick="filterMediaGallery('nature')" data-filter="nature" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-najd-ink border border-najd-sandBorder hover:bg-najd-sandDark">الطبيعة ووادي حنيفة</button>
+                            <button onclick="filterMediaGallery('heritage')" data-filter="heritage" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-najd-ink border border-najd-sandBorder hover:bg-najd-sandDark">التراث والمقتنيات</button>
+                        </div>
+                    </div>
+
+                    <div id="media-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- يتم توليد بطاقات الصور عبر JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================================================= -->
+    <!-- نافذة العرض المكبرة (LIGHTBOX MODAL)                      -->
+    <!-- ========================================================= -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightboxOnBackdrop(event)">
+        <div class="bg-najd-sand max-w-4xl w-full rounded-2xl overflow-hidden shadow-2xl border-2 border-najd-gold/50 animate-[fadeInPage_0.25s_ease]">
+            <!-- رأس النافذة -->
+            <div class="px-5 py-3.5 bg-najd-ink text-najd-sand flex items-center justify-between">
+                <span id="lightbox-category" class="text-xs font-bold text-najd-goldLight">فئة المعرض</span>
+                <button onclick="closeLightbox()" class="p-1.5 rounded-lg bg-white/10 hover:bg-najd-clay text-white transition-colors" aria-label="إغلاق">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- محتوى الصورة المكبرة -->
+            <div class="relative bg-[#1F1712] flex items-center justify-center">
+                <div id="lightbox-image-container" class="w-full max-h-[60vh] aspect-[16/10] overflow-hidden"></div>
+
+                <!-- أزرار التنقل بين الصور -->
+                <button onclick="stepLightbox(-1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-najd-ink/80 hover:bg-najd-clay text-white flex items-center justify-center shadow-lg border border-white/20" aria-label="السابق">
+                    →
+                </button>
+                <button onclick="stepLightbox(1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-najd-ink/80 hover:bg-najd-clay text-white flex items-center justify-center shadow-lg border border-white/20" aria-label="التالي">
+                    ←
+                </button>
+            </div>
+
+            <!-- الوصف التاريخي أسفل الصورة -->
+            <div class="p-5 sm:p-6 bg-najd-sand">
+                <h3 id="lightbox-title" class="text-xl sm:text-2xl font-bold text-najd-ink">عنوان الصورة</h3>
+                <p id="lightbox-desc" class="text-sm sm:text-base text-najd-inkMuted mt-2 leading-relaxed">وصف تفصيلي للصورة.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- التذييل التراثي (FOOTER)                                  -->
+    <!-- ========================================================= -->
+    <footer class="bg-najd-ink text-najd-sand mt-auto">
+        <div class="najdi-pattern-strip"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+                <div class="space-y-3">
+                    <h3 class="text-2xl font-bold text-najd-goldLight">الدولة السعودية الأولى</h3>
+                    <p class="text-sm text-najd-sand/75 leading-relaxed">
+                        منصة تعليمية وتراثية تفاعلية توثق ملحمة التأسيس عام ١٧٢٧م على يد الإمام محمد بن سعود، وتستعرض حضارة الدرعية وعمارتها النجدية الأصيلة.
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="font-bold text-najd-goldLight text-base">روابط الصفحات</h4>
+                    <ul class="space-y-2 text-sm text-najd-sand/80">
+                        <li><button onclick="navigateTo('home')" class="hover:text-najd-goldLight transition-colors">الرئيسية</button></li>
+                        <li><button onclick="navigateTo('timeline')" class="hover:text-najd-goldLight transition-colors">التأسيس والخط الزمني</button></li>
+                        <li><button onclick="navigateTo('architecture')" class="hover:text-najd-goldLight transition-colors">الدرعية والعمارة النجدية</button></li>
+                        <li><button onclick="navigateTo('society')" class="hover:text-najd-goldLight transition-colors">المجتمع والحياة اليومية</button></li>
+                        <li><button onclick="navigateTo('media')" class="hover:text-najd-goldLight transition-colors">المعرض المرئي والوثائقي</button></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3">
+                    <h4 class="font-bold text-najd-goldLight text-base">معالم خالدة</h4>
+                    <p class="text-sm text-najd-sand/75 leading-relaxed">
+                        الدرعية • حي الطريف • قصر سلوى • وادي حنيفة • جامع الإمام محمد بن سعود • سوق الموسم.
+                    </p>
+                    <div class="inline-block px-3.5 py-1.5 rounded-xl bg-white/10 text-xs text-najd-goldLight font-bold">
+                        يوم التأسيس • ٢٢ فبراير ١٧٢٧م
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-najd-sand/60 gap-2">
+                <span>جميع الحقوق محفوظة © الموسوعة التعليمية للدولة السعودية الأولى</span>
+                <span>تصميم تراثي نجدي معاصر</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- السكربتات التفاعلية والرسوم الفنية والمشغلات المرئية     -->
+    <!-- ========================================================= -->
+    <script>
+        /* -----------------------------------------------------------
+           1. مكتبة الرسوم الفنية التراثية (SVG Artworks عالية الدقة)
+           تضمن عمل 100% من الصور والرسومات بدون أي روابط خارجية مكسورة
+        ----------------------------------------------------------- */
+        const ARTWORKS = {
+            salwaPalace: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#E7C896"/>
+                            <stop offset="55%" stop-color="#F5E6CC"/>
+                            <stop offset="100%" stop-color="#FAF3E6"/>
+                        </linearGradient>
+                        <linearGradient id="clayWall" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#C88252"/>
+                            <stop offset="100%" stop-color="#9A5730"/>
+                        </linearGradient>
+                        <linearGradient id="clayShade" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#8A4B27"/>
+                            <stop offset="100%" stop-color="#6B371A"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="800" height="600" fill="url(#skyGrad)"/>
+                    <!-- قرص الشمس الدافئ -->
+                    <circle cx="640" cy="135" r="55" fill="#FBE5B6" opacity="0.85"/>
+                    <!-- كثبان بعيدة -->
+                    <path d="M0 370 Q200 320 420 365 T800 350 L800 600 L0 600 Z" fill="#DFC39D"/>
+                    <!-- مباني قصر سلوى الطينية -->
+                    <g>
+                        <!-- البرج الغربي -->
+                        <polygon points="110,450 130,190 245,190 265,450" fill="url(#clayWall)"/>
+                        <polygon points="245,190 285,205 295,450 265,450" fill="url(#clayShade)"/>
+                        <!-- شرفات البرج الغربي -->
+                        <path d="M128 190 L140 172 L152 190 L164 172 L176 190 L188 172 L200 190 L212 172 L224 190 L236 172 L247 190 Z" fill="#B87344"/>
+                        <!-- فرجات مثلثة -->
+                        <polygon points="160,235 170,218 180,235" fill="#3D2618"/>
+                        <polygon points="195,235 205,218 215,235" fill="#3D2618"/>
+                        <polygon points="155,285 165,268 175,285" fill="#3D2618"/>
+                        <polygon points="200,285 210,268 220,285" fill="#3D2618"/>
+                        <rect x="130" y="315" width="115" height="6" fill="#E5C594" opacity="0.7"/>
+
+                        <!-- الواجهة الرئيسية الوسطى لقصر سلوى -->
+                        <polygon points="275,450 290,150 510,150 525,450" fill="url(#clayWall)"/>
+                        <polygon points="510,150 555,170 565,450 525,450" fill="url(#clayShade)"/>
+                        <!-- شرفات القصر -->
+                        <path d="M290 150 L305 130 L320 150 L335 130 L350 150 L365 130 L380 150 L395 130 L410 150 L425 130 L440 150 L455 130 L470 150 L485 130 L500 150 L512 132 L510 150 Z" fill="#B87344"/>
+                        <!-- صفوف الفرجات النجدية -->
+                        <g fill="#362013">
+                            <polygon points="325,205 335,186 345,205"/>
+                            <polygon points="365,205 375,186 385,205"/>
+                            <polygon points="405,205 415,186 425,205"/>
+                            <polygon points="445,205 455,186 465,205"/>
+                            <polygon points="320,265 330,246 340,265"/>
+                            <polygon points="365,265 375,246 385,265"/>
+                            <polygon points="410,265 420,246 430,265"/>
+                            <polygon points="455,265 465,246 475,265"/>
+                        </g>
+                        <!-- أحزمة جصية بيضاء -->
+                        <rect x="288" y="295" width="224" height="7" fill="#F4EAD5"/>
+                        <rect x="284" y="365" width="232" height="5" fill="#F4EAD5" opacity="0.8"/>
+                        <!-- بوابة القصر الخشبية -->
+                        <rect x="372" y="375" width="56" height="75" rx="3" fill="#4A2B18"/>
+                        <line x1="400" y1="375" x2="400" y2="450" stroke="#2B170B" stroke-width="2"/>
+
+                        <!-- الجناح الشرقي -->
+                        <polygon points="550,450 562,225 680,225 692,450" fill="url(#clayWall)"/>
+                        <path d="M562 225 L575 208 L588 225 L601 208 L614 225 L627 208 L640 225 L653 208 L666 225 L680 208 L680 225 Z" fill="#B87344"/>
+                        <polygon points="600,275 610,258 620,275" fill="#362013"/>
+                        <polygon points="635,275 645,258 655,275" fill="#362013"/>
+                    </g>
+
+                    <!-- واحة النخيل في وادي حنيفة -->
+                    <rect x="0" y="445" width="800" height="155" fill="#C9A675"/>
+                    <path d="M0 495 Q240 465 490 500 T800 480 L800 600 L0 600 Z" fill="#4D5D3B"/>
+                    <!-- نخيل نجد -->
+                    <g transform="translate(75, 340)">
+                        <path d="M18 130 Q22 70 15 20" stroke="#6B4423" stroke-width="9" fill="none"/>
+                        <path d="M15 22 Q-25 5 -45 30 M15 22 Q-15 -15 -35 5 M15 22 Q15 -22 35 2 M15 22 Q50 0 65 28 M15 22 Q45 25 55 48 M15 22 Q-20 25 -30 48" stroke="#3F522E" stroke-width="5" stroke-linecap="round" fill="none"/>
+                    </g>
+                    <g transform="translate(700, 355)">
+                        <path d="M18 120 Q12 65 20 18" stroke="#6B4423" stroke-width="8" fill="none"/>
+                        <path d="M20 20 Q-20 3 -40 28 M20 20 Q-10 -15 -30 5 M20 20 Q20 -20 40 4 M20 20 Q52 2 65 26 M20 20 Q45 25 52 45" stroke="#4D5D3B" stroke-width="5" stroke-linecap="round" fill="none"/>
+                    </g>
+                </svg>
+            `,
+            wadiHanifah: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="800" height="600" fill="#F2E4C8"/>
+                    <!-- جرف طويق ووادي حنيفة -->
+                    <polygon points="0,250 180,190 360,235 560,180 800,220 800,400 0,400" fill="#CFA676"/>
+                    <polygon points="0,290 220,245 450,275 680,230 800,250 800,430 0,430" fill="#B58352"/>
+                    <!-- مجرى المياه والواحة -->
+                    <rect x="0" y="370" width="800" height="230" fill="#5A6B44"/>
+                    <path d="M150 600 Q340 480 410 420 T560 370 L630 370 Q500 450 450 510 T290 600 Z" fill="#6897A6"/>
+                    <!-- بساتين النخيل -->
+                    <g fill="#3A4B29">
+                        <circle cx="130" cy="410" r="42"/><circle cx="170" cy="420" r="35"/>
+                        <circle cx="640" cy="405" r="45"/><circle cx="690" cy="420" r="38"/>
+                        <circle cx="240" cy="460" r="36"/><circle cx="560" cy="475" r="40"/>
+                    </g>
+                    <!-- بيوت طينية على حافة الوادي -->
+                    <rect x="330" y="210" width="90" height="55" fill="#B87344"/>
+                    <rect x="430" y="200" width="110" height="65" fill="#9E5A32"/>
+                    <polygon points="350,235 357,223 364,235" fill="#2D221B"/>
+                    <polygon points="460,230 467,218 474,230" fill="#2D221B"/>
+                </svg>
+            `,
+            najdiArchDetails: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="800" height="600" fill="#B87344"/>
+                    <!-- ملمس جدار الطين -->
+                    <rect x="40" y="40" width="720" height="520" rx="16" fill="#A86338" stroke="#E2C383" stroke-width="4"/>
+                    <!-- إفريز شرفات نجدية -->
+                    <path d="M80 120 L110 80 L140 120 L170 80 L200 120 L230 80 L260 120 L290 80 L320 120 L350 80 L380 120 L410 80 L440 120 L470 80 L500 120 L530 80 L560 120 L590 80 L620 120 L650 80 L680 120 L720 120" fill="none" stroke="#F7F3EB" stroke-width="6" stroke-linejoin="round"/>
+                    <!-- فرجات مثلثة للتهوية والإضاءة -->
+                    <g fill="#2D221B" stroke="#F7F3EB" stroke-width="3">
+                        <polygon points="180,240 215,180 250,240"/>
+                        <polygon points="365,240 400,180 435,240"/>
+                        <polygon points="550,240 585,180 620,240"/>
+                    </g>
+                    <!-- حزام زخرفي جصي -->
+                    <rect x="80" y="280" width="640" height="24" fill="#F7F3EB"/>
+                    <path d="M90 292 L110 284 L130 292 L150 284 L170 292 L190 284 L210 292 L230 284 L250 292 L270 284 L290 292 L310 284 L330 292 L350 284 L370 292 L390 284 L410 292 L430 284 L450 292 L470 284 L490 292 L510 284 L530 292 L550 284 L570 292 L590 284 L610 292 L630 284 L650 292 L670 284 L690 292 L710 284" fill="none" stroke="#9E5A32" stroke-width="2.5"/>
+                    <!-- باب خشبي نجدي منقوش -->
+                    <rect x="290" y="335" width="220" height="225" fill="#59331B" stroke="#F7F3EB" stroke-width="5"/>
+                    <line x1="400" y1="335" x2="400" y2="560" stroke="#2D190C" stroke-width="4"/>
+                    <circle cx="345" cy="410" r="24" fill="none" stroke="#C59B4E" stroke-width="4"/>
+                    <circle cx="455" cy="410" r="24" fill="none" stroke="#C59B4E" stroke-width="4"/>
+                    <circle cx="345" cy="495" r="24" fill="none" stroke="#C59B4E" stroke-width="4"/>
+                    <circle cx="455" cy="495" r="24" fill="none" stroke="#C59B4E" stroke-width="4"/>
+                </svg>
+            `,
+            najdiMajlis: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="800" height="600" fill="#EFE4D0"/>
+                    <!-- جدار المجلس وزخارف الجص -->
+                    <rect x="0" y="0" width="800" height="430" fill="#E3D2B6"/>
+                    <rect x="60" y="55" width="680" height="170" rx="12" fill="#F7F3EB" stroke="#B87344" stroke-width="4"/>
+                    <!-- كوة الكمار (رفوف الدلال) -->
+                    <rect x="110" y="85" width="160" height="110" rx="8" fill="#8C4E2B"/>
+                    <rect x="320" y="85" width="160" height="110" rx="8" fill="#8C4E2B"/>
+                    <rect x="530" y="85" width="160" height="110" rx="8" fill="#8C4E2B"/>
+                    <!-- دلال القهوة النحاسية -->
+                    <g fill="#D4A64A">
+                        <ellipse cx="190" cy="165" rx="18" ry="24"/>
+                        <rect x="182" y="128" width="16" height="20"/>
+                        <ellipse cx="400" cy="165" rx="20" ry="26"/>
+                        <rect x="391" y="125" width="18" height="22"/>
+                        <ellipse cx="610" cy="165" rx="18" ry="24"/>
+                        <rect x="602" y="128" width="16" height="20"/>
+                    </g>
+                    <!-- السدو والمفارش النجدية -->
+                    <rect x="0" y="430" width="800" height="170" fill="#8F2D22"/>
+                    <rect x="0" y="455" width="800" height="24" fill="#F7F3EB"/>
+                    <rect x="0" y="505" width="800" height="18" fill="#2D221B"/>
+                    <rect x="0" y="545" width="800" height="22" fill="#C59B4E"/>
+                    <!-- الوجار وموقد النار -->
+                    <rect x="290" y="395" width="220" height="75" rx="8" fill="#6E4730" stroke="#F7F3EB" stroke-width="3"/>
+                    <path d="M385 435 Q400 390 415 435 Q400 420 385 435 Z" fill="#E87A24"/>
+                </svg>
+            `,
+            manuscripts: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="800" height="600" fill="#3B281C"/>
+                    <!-- رحل خشبي ومخطوطة تاريخية -->
+                    <polygon points="160,470 400,360 640,470 600,510 400,415 200,510" fill="#7C4B2A"/>
+                    <!-- صفحات المخطوطة المفتوحة -->
+                    <path d="M180 210 Q290 190 400 225 L400 410 Q290 380 180 400 Z" fill="#F8F1E1" stroke="#C59B4E" stroke-width="3"/>
+                    <path d="M620 210 Q510 190 400 225 L400 410 Q510 380 620 400 Z" fill="#F3E8D0" stroke="#C59B4E" stroke-width="3"/>
+                    <!-- إطار مذهب -->
+                    <rect x="205" y="235" width="170" height="140" fill="none" stroke="#B87344" stroke-width="2"/>
+                    <rect x="425" y="235" width="170" height="140" fill="none" stroke="#B87344" stroke-width="2"/>
+                    <!-- سطور الخط العربي -->
+                    <g stroke="#2D221B" stroke-width="3" stroke-linecap="round">
+                        <line x1="230" y1="265" x2="350" y2="265"/>
+                        <line x1="240" y1="290" x2="350" y2="290"/>
+                        <line x1="225" y1="315" x2="350" y2="315"/>
+                        <line x1="250" y1="340" x2="350" y2="340"/>
+                        <line x1="450" y1="265" x2="570" y2="265"/>
+                        <line x1="450" y1="290" x2="560" y2="290"/>
+                        <line x1="450" y1="315" x2="575" y2="315"/>
+                        <line x1="450" y1="340" x2="550" y2="340"/>
+                    </g>
+                    <!-- محبرة وقلم قصب -->
+                    <circle cx="670" cy="430" r="28" fill="#C59B4E"/>
+                    <line x1="665" y1="425" x2="735" y2="320" stroke="#E5C890" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+            `,
+            diriyahWall: `
+                <svg viewBox="0 0 800 600" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="800" height="600" fill="#EAD7B7"/>
+                    <!-- سور الدرعية وأبراج المراقبة -->
+                    <polygon points="0,330 800,290 800,520 0,520" fill="#B87344"/>
+                    <!-- برج مراقبة دائري مخروطي -->
+                    <polygon points="150,520 185,140 285,140 320,520" fill="#9E5A32"/>
+                    <path d="M185 140 L197 122 L210 140 L222 122 L235 140 L247 122 L260 140 L272 122 L285 140 Z" fill="#7A4222"/>
+                    <!-- مزاغل الرماية والمراقبة -->
+                    <rect x="228" y="185" width="12" height="34" fill="#2D221B"/>
+                    <rect x="200" y="255" width="10" height="28" fill="#2D221B"/>
+                    <rect x="258" y="255" width="10" height="28" fill="#2D221B"/>
+                    <!-- شرفات السور الممتد -->
+                    <path d="M320 315 L340 295 L360 315 L380 295 L400 315 L420 295 L440 315 L460 295 L480 315 L500 295 L520 315 L540 295 L560 315 L580 295 L600 315 L620 295 L640 315 L660 295 L680 315 L700 295 L720 315 L740 295 L760 315 L780 295 L800 315" fill="none" stroke="#8C4E2B" stroke-width="6"/>
+                    <rect x="0" y="510" width="800" height="90" fill="#C9A675"/>
+                </svg>
+            `
+        };
+
+        /* -----------------------------------------------------------
+           2. بيانات الصفحات والتنقل (SPA Router)
+        ----------------------------------------------------------- */
+        let currentPage = 'home';
+
+        function navigateTo(pageId) {
+            currentPage = pageId;
+            // إخفاء جميع الصفحات وإظهار الصفحة المطلوبة
+            document.querySelectorAll('.page-section').forEach(sec => {
+                sec.classList.remove('active');
+            });
+            const target = document.getElementById(`page-${pageId}`);
+            if (target) {
+                target.classList.add('active');
+            }
+
+            // تحديث حالة الأزرار في شريط التنقل (سطح المكتب والجوال)
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.dataset.nav === pageId) {
+                    btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-najd-clayDark text-white shadow-sm transition-all duration-200';
+                } else {
+                    btn.className = 'nav-btn px-4 py-2.5 rounded-xl text-sm font-bold text-najd-ink hover:bg-najd-sandDark hover:text-najd-clayDark transition-all duration-200';
+                }
+            });
+
+            document.querySelectorAll('.nav-btn-mobile').forEach(btn => {
+                if (btn.dataset.nav === pageId) {
+                    btn.className = 'nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold bg-najd-clayDark text-white transition-colors';
+                } else {
+                    btn.className = 'nav-btn-mobile w-full text-right block px-4 py-3 rounded-xl text-base font-bold text-najd-ink hover:bg-najd-sandDark transition-colors';
+                }
+            });
+
+            // إغلاق قائمة الجوال إن كانت مفتوحة
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (!mobileMenu.classList.contains('hidden')) {
+                toggleMobileMenu();
+            }
+
+            // الصعود لأعلى الصفحة بسلاسة
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+            // إذا انتقل للمعرض المرئي، شغّل المشغل الوثائقي تلقائياً
+            if (pageId === 'media' && !docVideoState.isPlaying) {
+                docVideoState.isPlaying = true;
+                updateDocControls();
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            menu.classList.toggle('hidden');
+            openIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        }
+
+        function scrollToHomeVideo() {
+            const el = document.getElementById('home-video-section');
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth' });
+                if (!homeVideoState.isPlaying) {
+                    toggleHomeVideo();
+                }
+            }
+        }
+
+        /* -----------------------------------------------------------
+           3. بيانات الخط الزمني التفاعلي (صفحة التأسيس والخط الزمني)
+        ----------------------------------------------------------- */
+        const TIMELINE_DATA = [
+            {
+                year: '١٤٤٦م (٨٥٠هـ)',
+                title: 'تأسيس الدرعية على ضفاف وادي حنيفة',
+                leader: 'مانع بن ربيعة المريدي',
+                badge: 'اللبنة الأولى',
+                artwork: 'wadiHanifah',
+                summary: 'قدوم مانع المريدي الجد الثاني عشر لخادم الحرمين الشريفين الملك سلمان بن عبدالعزيز إلى وادي حنيفة وتأسيسه مدينة الدرعية، لتصبح مركزاً حضرياً وزراعياً مهماً في قلب نجد.',
+                highlights: [
+                    'استقرار المردة في منطقة غصيبة والمليبيد.',
+                    'تسمية المدينة بالدرعية نسبة إلى الدروع أو درعهم الحصين.',
+                    'بناء نواة المجتمع الزراعي والتجاري المستقر.'
+                ]
+            },
+            {
+                year: '١٧٢٧م (١١٣٩هـ)',
+                title: 'تأسيس الدولة السعودية الأولى (يوم التأسيس)',
+                leader: 'الإمام محمد بن سعود',
+                badge: 'نقطة التحول الكبرى',
+                artwork: 'salwaPalace',
+                summary: 'تولى الإمام محمد بن سعود الحكم في الدرعية في منتصف عام ١١٣٩هـ (٢٢ فبراير ١٧٢٧م)، معلناً تأسيس الدولة السعودية الأولى، وموحداً شطري الدرعية وناشراً الأمن والاستقرار في المنطقة.',
+                highlights: [
+                    'إرساء دعائم الوحدة والاستقرار السياسي في نجد.',
+                    'تأمين طرق الحج والتجارة المارة بوسط الجزيرة العربية.',
+                    'انطلاق مرحلة البناء المؤسسي والعمراني في الدرعية.'
+                ]
+            },
+            {
+                year: '١٧٦٥م (١١٧٩هـ)',
+                title: 'عهد التوسع والاستقرار المؤسسي',
+                leader: 'الإمام عبدالعزيز بن محمد بن سعود',
+                badge: 'توسيع النطاق',
+                artwork: 'diriyahWall',
+                summary: 'واصل الإمام عبدالعزيز بن محمد مسيرة والده في ترسيخ الأمن وتوسيع رقعة الدولة السعودية الأولى لتشمل معظم أقاليم نجد والأحساء وأطراف الحجاز، مع ازدهار العلم والكتاتيب.',
+                highlights: [
+                    'اكتمال بناء أجزاء رئيسية من قصر سلوى وحي الطريف.',
+                    'ازدهار الحركة العلمية واستقطاب العلماء وطلبة العلم.',
+                    'تنظيم شؤون الإدارة وبيت المال.'
+                ]
+            },
+            {
+                year: '١٨٠٣م (١٢١٨هـ)',
+                title: 'ذروة الامتداد الحضاري والجغرافي',
+                leader: 'الإمام سعود بن عبدالعزيز (سعود الكبير)',
+                badge: 'الاتساع الكبير',
+                artwork: 'najdiArchDetails',
+                summary: 'بلغت الدولة السعودية الأولى أقصى اتساعها الجغرافي في عهد الإمام سعود الكبير، حيث امتدت من أطراف الشام شمالاً إلى عُمان واليمن جنوباً، ومن الخليج العربي شرقاً إلى البحر الأحمر غرباً.',
+                highlights: [
+                    'توفير الأمن الشامل لقوافل الحجاج من كافة الأقطار.',
+                    'ازدهار التجارة في أسواق الدرعية مثل سوق الموسم.',
+                    'تطوير العمارة الدفاعية والقصور في حي الطريف.'
+                ]
+            },
+            {
+                year: '١٨١٤م — ١٨١٨م',
+                title: 'الدفاع البطولي عن الدرعية ونهاية المرحلة الأولى',
+                leader: 'الإمام عبدالله بن سعود',
+                badge: 'الصمود والتضحية',
+                artwork: 'manuscripts',
+                summary: 'قاد الإمام عبدالله بن سعود الدفاع البطولي عن الدرعية أمام الحملات العسكرية المتتالية، مسجلاً أروع صور الشجاعة والثبات حتى عام ١٨١٨م (١٢٣٣هـ)، ليبقى إرث الدولة حياً يمهد لقيام الدولة السعودية الثانية بعد سنوات قليلة.',
+                highlights: [
+                    'صمود أسوار الدرعية وأهلها في الدفاع عن عاصمتهم.',
+                    'بقاء القيم والمبادئ الراسخة التي أسست عليها الدولة.',
+                    'استعادة الإمام تركي بن عبدالله الحكم عام ١٨٢٤م.'
+                ]
+            }
+        ];
+
+        let activeTimelineIdx = 1; // البدء بيوم التأسيس 1727م
+
+        function renderTimelinePage() {
+            const selector = document.getElementById('timeline-selector');
+            const detailCard = document.getElementById('timeline-detail-card');
+            const verticalList = document.getElementById('timeline-vertical-list');
+
+            // أزرار السنوات
+            selector.innerHTML = TIMELINE_DATA.map((item, idx) => `
+                <button onclick="selectTimelineItem(${idx})" class="px-4 py-2.5 rounded-xl text-sm font-bold transition-all ${
+                    idx === activeTimelineIdx
+                        ? 'bg-najd-clayDark text-white shadow-md scale-[1.02]'
+                        : 'bg-white text-najd-ink border border-najd-sandBorder hover:bg-najd-sandDark'
+                }">
+                    ${item.year}
+                </button>
+            `).join('');
+
+            // بطاقة التفاصيل
+            const current = TIMELINE_DATA[activeTimelineIdx];
+            detailCard.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    <div class="lg:col-span-5 bg-najd-sandDark min-h-[260px]">
+                        ${ARTWORKS[current.artwork]}
+                    </div>
+                    <div class="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between space-y-5">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2.5 mb-3">
+                                <span class="px-3 py-1 rounded-lg bg-najd-clayDark text-white text-xs font-bold">${current.year}</span>
+                                <span class="px-3 py-1 rounded-lg bg-najd-olive/15 text-najd-olive text-xs font-bold">${current.badge}</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl font-bold text-najd-ink">${current.title}</h2>
+                            <p class="text-sm font-bold text-najd-clayDark mt-1">القائد: ${current.leader}</p>
+                            <p class="text-najd-inkMuted mt-3 leading-relaxed">${current.summary}</p>
+                        </div>
+
+                        <div class="bg-najd-sand p-4 rounded-xl border border-najd-sandBorder">
+                            <h4 class="text-sm font-bold text-najd-ink mb-2">أبرز المنجزات والأحداث:</h4>
+                            <ul class="space-y-1.5 text-sm text-najd-inkMuted">
+                                ${current.highlights.map(h => `<li class="flex items-start gap-2"><span class="text-najd-clayDark font-bold">◆</span><span>${h}</span></li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            // القائمة الرأسية الكاملة
+            verticalList.innerHTML = TIMELINE_DATA.map((item, idx) => `
+                <div onclick="selectTimelineItem(${idx})" class="cursor-pointer relative bg-white p-5 sm:p-6 rounded-2xl border ${
+                    idx === activeTimelineIdx ? 'border-najd-clayDark ring-2 ring-najd-clay/20 shadow-md' : 'border-najd-sandBorder hover:border-najd-clay'
+                } transition-all">
+                    <span class="absolute -right-[35px] sm:-right-[51px] top-6 w-5 h-5 rounded-full border-4 border-najd-sand ${
+                        idx === activeTimelineIdx ? 'bg-najd-clayDark scale-125' : 'bg-najd-gold'
+                    }"></span>
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="font-heritage text-xl font-bold text-najd-clayDark">${item.year}</span>
+                        <span class="text-xs font-bold text-najd-inkMuted bg-najd-sand px-3 py-1 rounded-lg">${item.leader}</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-najd-ink mt-1.5">${item.title}</h3>
+                    <p class="text-sm text-najd-inkMuted mt-2 leading-relaxed">${item.summary}</p>
+                </div>
+            `).join('');
+        }
+
+        function selectTimelineItem(idx) {
+            activeTimelineIdx = idx;
+            renderTimelinePage();
+            document.getElementById('timeline-detail-card').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        /* -----------------------------------------------------------
+           4. بيانات العمارة النجدية (صفحة الدرعية والعمارة النجدية)
+        ----------------------------------------------------------- */
+        const ARCHITECTURE_ITEMS = [
+            {
+                id: 'arch-1',
+                title: 'الفرجات المثلثة (فتحات التهوية والإضاءة)',
+                category: 'العمارة والقصور',
+                artwork: 'najdiArchDetails',
+                shortDesc: 'فتحات هندسية مثلثة الشكل تتوزع في صفوف منتظمة أعلى الجدران الطينية.',
+                fullDesc: 'تُعد الفرجات من أبرز سمات العمارة النجدية في الدرعية؛ إذ تسمح بدخول الهواء اللطيف وتصريف الهواء الساخن إلى الأعلى، كما توفر إضاءة طبيعية ناعمة تحمي داخل القصور من وهج الشمس المباشر وتمنح الواجهات طابعاً جمالياً فريداً.'
+            },
+            {
+                id: 'arch-2',
+                title: 'الشرفات النجدية (التيجان العلوية)',
+                category: 'العمارة والقصور',
+                artwork: 'salwaPalace',
+                shortDesc: 'زخارف مثلثة متكررة تتوج حواف الأسطح والأبراج في قصور الدرعية.',
+                fullDesc: 'تعمل الشرفات النجدية كإطار معماري متوج لأسطح القصور والمساجد، وتساعد في حماية حواف الجدران الطينية العلوية من مياه الأمطار، فضلاً عن إضفاء هيبة بصرية متناسقة على أفق حي الطريف.'
+            },
+            {
+                id: 'arch-3',
+                title: 'أسوار الدرعية وأبراج المراقبة',
+                category: 'العمارة والقصور',
+                artwork: 'diriyahWall',
+                shortDesc: 'منظومة دفاعية متكاملة تحيط بالدرعية وتضم أبراجاً مخروطية للمراقبة.',
+                fullDesc: 'شُيّدت أسوار الدرعية من الحجر والطين المدكوك بارتفاعات شاهقة تتخللها أبراج مراقبة دائرية ومربعة مزودة بمزاغل للرصد والحماية، مما وفّر حصانة منيعة للعاصمة وسكانها.'
+            },
+            {
+                id: 'arch-4',
+                title: 'الأبواب الخشبية المنقوشة',
+                category: 'التراث والمقتنيات',
+                artwork: 'najdiArchDetails',
+                shortDesc: 'أبواب تُصنع من خشب الأثل والنخيل وتُزين بنقوش هندسية وألوان طبيعية.',
+                fullDesc: 'برع الحرفيون في الدرعية في صناعة الأبواب الخشبية الضخمة وتزيينها بالمسامير المعدنية والنقوش الهندسية والزهرية المحفورة، لتعبر عن الذائقة الفنية الرفيعة لأهل نجد.'
+            },
+            {
+                id: 'arch-5',
+                title: 'الزخارف الجصية والكمار',
+                category: 'التراث والمقتنيات',
+                artwork: 'najdiMajlis',
+                shortDesc: 'أفاريز وكوات جصية بيضاء تزين جدران المجالس وقاعات الاستقبال.',
+                fullDesc: 'يُستخدم الجص الأبيض المستخرج محلياً لتغطية الجدران الداخلية وتشكيل رفوف وكوات هندسية تُعرف بـ "الكمار" تُرص فيها دلال القهوة النحاسية والأباريق، مما يضفي تبايناً جمالياً بديعاً مع لون الطين الدافئ.'
+            },
+            {
+                id: 'arch-6',
+                title: 'التكامل مع طبيعة وادي حنيفة',
+                category: 'الطبيعة ووادي حنيفة',
+                artwork: 'wadiHanifah',
+                shortDesc: 'تخطيط عمراني ذكي يضع المساكن على المرتفعات الصخرية ويحفظ بطن الوادي للزراعة.',
+                fullDesc: 'استثمر معماريو الدولة السعودية الأولى تضاريس وادي حنيفة بذكاء؛ فبنوا القصور والأحياء السكنية على الحواف الصخرية المرتفعة بعيداً عن مجرى السيول، وتركوا الأراضي الخصبة في بطن الوادي لبساتين النخيل والزراعة.'
+            }
+        ];
+
+        function renderArchitecturePage() {
+            document.getElementById('arch-featured-artwork').innerHTML = ARTWORKS.salwaPalace;
+            const grid = document.getElementById('arch-gallery-grid');
+            grid.innerHTML = ARCHITECTURE_ITEMS.map((item, idx) => `
+                <div onclick="openCustomLightbox('${item.title}', '${item.category}', '${item.fullDesc}', '${item.artwork}')" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="h-52 overflow-hidden relative bg-najd-sandDark">
+                        ${ARTWORKS[item.artwork]}
+                        <span class="absolute top-3 right-3 bg-najd-ink/80 text-najd-goldLight text-xs font-bold px-3 py-1 rounded-lg">
+                            اضغط للتكبير 🔍
+                        </span>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-3">
+                        <div>
+                            <h3 class="text-xl font-bold text-najd-ink group-hover:text-najd-clayDark transition-colors">${item.title}</h3>
+                            <p class="text-sm text-najd-inkMuted mt-2 leading-relaxed">${item.shortDesc}</p>
+                        </div>
+                        <span class="text-xs font-bold text-najd-olive">اقرأ الوظيفة المعمارية والبيئية ←</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        /* -----------------------------------------------------------
+           5. بيانات المجتمع والحياة اليومية (صفحة المجتمع)
+        ----------------------------------------------------------- */
+        const SOCIETY_SECTIONS = [
+            {
+                title: 'الزراعة والوفرة في وادي حنيفة',
+                tag: 'الاقتصاد الزراعي',
+                artwork: 'wadiHanifah',
+                desc: 'شكّلت بساتين النخيل والحبوب والفواكه في وادي حنيفة عصب الحياة الاقتصادية؛ حيث اعتمد المزارعون على السواني والآبار وقنوات الري المنظمة التي ضمنت الاكتفاء الذاتي وتصدير الفائض.'
+            },
+            {
+                title: 'التجارة وسوق الموسم في الدرعية',
+                tag: 'الحركة التجارية',
+                artwork: 'salwaPalace',
+                desc: 'بفضل استتباب الأمن على طرق القوافل، ازدهر "سوق الموسم" الشهير في الدرعية كمركز تجاري يلتقي فيه التجار من نجد والأحساء والحجاز والعراق والشام لتبادل السلع والمنتجات.'
+            },
+            {
+                title: 'النهضة العلمية والكتاتيب',
+                tag: 'العلم والمعرفة',
+                artwork: 'manuscripts',
+                desc: 'حظي التعليم برعاية كبيرة من أئمة الدولة السعودية الأولى؛ فانتشرت الكتاتيب لتعليم القراءة والكتابة والقرآن الكريم، وازدهرت حلقات العلم في المساجد ونسخ المخطوطات.'
+            },
+            {
+                title: 'الفنون الحرفية والصناعات اليدوية',
+                tag: 'الإبداع الحرفي',
+                artwork: 'najdiArchDetails',
+                desc: 'ازدهرت حرف النجارة، والحدادة، وصياغة الدلال النحاسية، وحياكة السدو من صوف الأغنام ووبر الإبل، لتلبية احتياجات المنازل والقصور بأعلى درجات الإتقان.'
+            }
+        ];
+
+        function renderSocietyPage() {
+            document.getElementById('society-majlis-artwork').innerHTML = ARTWORKS.najdiMajlis;
+            const grid = document.getElementById('society-cards-grid');
+            grid.innerHTML = SOCIETY_SECTIONS.map(sec => `
+                <div class="bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row">
+                    <div class="sm:w-2/5 h-52 sm:h-auto bg-najd-sandDark overflow-hidden">
+                        ${ARTWORKS[sec.artwork]}
+                    </div>
+                    <div class="sm:w-3/5 p-6 flex flex-col justify-center space-y-2.5">
+                        <span class="self-start px-3 py-1 rounded-lg bg-najd-olive/15 text-najd-olive text-xs font-bold">${sec.tag}</span>
+                        <h3 class="text-2xl font-bold text-najd-ink">${sec.title}</h3>
+                        <p class="text-sm text-najd-inkMuted leading-relaxed">${sec.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        /* -----------------------------------------------------------
+           6. بيانات المعرض المرئي والوثائقي (صفحة المعرض المرئي)
+        ----------------------------------------------------------- */
+        const DOC_CHAPTERS = [
+            {
+                id: 0,
+                title: 'الفصل الأول: التأسيس والانطلاقة ١٧٢٧م',
+                duration: '01:20',
+                caption: 'في عام ١٧٢٧م، أرسى الإمام محمد بن سعود دعائم الدولة السعودية الأولى من الدرعية لتبدأ مسيرة الوحدة والاستقرار.',
+                palette: { sky: '#E5C391', ground: '#B87344', accent: '#4D5D3B' }
+            },
+            {
+                id: 1,
+                title: 'الفصل الثاني: الدرعية وحضارة الطين',
+                duration: '01:45',
+                caption: 'تألق حي الطريف وقصر سلوى كتحفة معمارية نجدية جمعت بين القوة الدفاعية والجمال الهندسي المستدام.',
+                palette: { sky: '#D9B17E', ground: '#9E5A32', accent: '#C59B4E' }
+            },
+            {
+                id: 2,
+                title: 'الفصل الثالث: الامتداد والاستقرار',
+                duration: '01:30',
+                caption: 'عمّ الأمن أرجاء الجزيرة العربية، وتأمّنت طرق التجارة والحج تحت راية الدولة السعودية الأولى.',
+                palette: { sky: '#EAD2AC', ground: '#8C4E2B', accent: '#4D5D3B' }
+            },
+            {
+                id: 3,
+                title: 'الفصل الرابع: الحياة العلمية والاجتماعية',
+                duration: '01:15',
+                caption: 'ازدهرت حلقات العلم والكتاتيب وأسواق التجارة، وتجلت قيم الكرم والضيافة في مجالس الدرعية.',
+                palette: { sky: '#DFC092', ground: '#7A4222', accent: '#E2C383' }
+            }
+        ];
+
+        const MEDIA_GALLERY_ITEMS = [
+            {
+                title: 'قصر سلوى التاريخي بحي الطريف',
+                category: 'palaces',
+                categoryLabel: 'العمارة والقصور',
+                artwork: 'salwaPalace',
+                desc: 'المقر الرئيسي لحكم أئمة الدولة السعودية الأولى في الدرعية، ويتميز بواجهاته الطينية الشاهقة وشرفاته المثلثة.'
+            },
+            {
+                title: 'بساتين النخيل في وادي حنيفة',
+                category: 'nature',
+                categoryLabel: 'الطبيعة ووادي حنيفة',
+                artwork: 'wadiHanifah',
+                desc: 'الشريان الحيوي للدرعية، حيث تتعانق الواحات الخضراء ومجاري المياه مع الجروف الصخرية المحيطة.'
+            },
+            {
+                title: 'الفرجات والزخارف الجصية النجدية',
+                category: 'palaces',
+                categoryLabel: 'العمارة والقصور',
+                artwork: 'najdiArchDetails',
+                desc: 'تفاصيل دقيقة للفتحات المثلثة للتهوية والأبواب الخشبية المنقوشة التي تعكس براعة المعمار النجدي.'
+            },
+            {
+                title: 'المجلس النجدي ودلال القهوة',
+                category: 'heritage',
+                categoryLabel: 'التراث والمقتنيات',
+                artwork: 'najdiMajlis',
+                desc: 'الكمار الجصي المزخرف بدلال القهوة النحاسية ومفارش السدو التقليدية في مجالس الضيافة بالدرعية.'
+            },
+            {
+                title: 'المخطوطات والنهضة العلمية',
+                category: 'heritage',
+                categoryLabel: 'التراث والمقتنيات',
+                artwork: 'manuscripts',
+                desc: 'جانب من الحركة العلمية ونسخ الكتب والمخطوطات التي ازدهرت في مساجد ومدارس الدولة السعودية الأولى.'
+            },
+            {
+                title: 'أسوار الدرعية وأبراج الحماية',
+                category: 'palaces',
+                categoryLabel: 'العمارة والقصور',
+                artwork: 'diriyahWall',
+                desc: 'الحصون والأسوار الطينية الممتدة التي شكلت درعاً واقياً للدرعية وسكانها.'
+            }
+        ];
+
+        let currentGalleryFilter = 'all';
+        let filteredGalleryList = [...MEDIA_GALLERY_ITEMS];
+        let lightboxIndex = 0;
+
+        function renderMediaPage() {
+            // قائمة الفصول الوثائقية
+            const chaptersList = document.getElementById('doc-chapters-list');
+            chaptersList.innerHTML = DOC_CHAPTERS.map((ch, idx) => `
+                <button onclick="selectDocChapter(${idx})" class="w-full text-right p-3.5 rounded-xl border transition-all flex items-center justify-between gap-2 ${
+                    idx === docVideoState.chapterIdx
+                        ? 'bg-najd-clayDark text-white border-najd-clayDark shadow-sm'
+                        : 'bg-white text-najd-ink border-najd-sandBorder hover:bg-najd-sandDark'
+                }">
+                    <span class="text-sm font-bold leading-snug">${ch.title}</span>
+                    <span class="text-xs font-mono opacity-80 shrink-0">${ch.duration}</span>
+                </button>
+            `).join('');
+
+            document.getElementById('doc-chapter-badge').textContent = `الفصل ${docVideoState.chapterIdx + 1} من ٤`;
+            document.getElementById('doc-video-caption').textContent = DOC_CHAPTERS[docVideoState.chapterIdx].caption;
+
+            // شبكة الصور
+            filteredGalleryList = currentGalleryFilter === 'all'
+                ? MEDIA_GALLERY_ITEMS
+                : MEDIA_GALLERY_ITEMS.filter(item => item.category === currentGalleryFilter);
+
+            const grid = document.getElementById('media-gallery-grid');
+            grid.innerHTML = filteredGalleryList.map((item, idx) => `
+                <div onclick="openLightbox(${idx})" class="cursor-pointer group bg-white rounded-2xl overflow-hidden border border-najd-sandBorder shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="h-56 overflow-hidden relative bg-najd-sandDark">
+                        ${ARTWORKS[item.artwork]}
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/25 transition-colors flex items-center justify-center">
+                            <span class="opacity-0 group-hover:opacity-100 transition-opacity bg-najd-ink/90 text-najd-goldLight px-4 py-2 rounded-xl text-xs font-bold shadow-lg">
+                                عرض مكبّر 🔍
+                            </span>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-grow flex flex-col justify-between space-y-2">
+                        <span class="text-xs font-bold text-najd-clayDark">${item.categoryLabel}</span>
+                        <h3 class="text-lg font-bold text-najd-ink group-hover:text-najd-clayDark transition-colors">${item.title}</h3>
+                        <p class="text-xs sm:text-sm text-najd-inkMuted line-clamp-2">${item.desc}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function filterMediaGallery(category) {
+            currentGalleryFilter = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-najd-clayDark text-white shadow-sm';
+                } else {
+                    btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-white text-najd-ink border border-najd-sandBorder hover:bg-najd-sandDark';
+                }
+            });
+            renderMediaPage();
+        }
+
+        /* -----------------------------------------------------------
+           7. نافذة التكبير (Lightbox)
+        ----------------------------------------------------------- */
+        function openLightbox(idx) {
+            lightboxIndex = idx;
+            const item = filteredGalleryList[lightboxIndex];
+            if (!item) return;
+
+            document.getElementById('lightbox-category').textContent = item.categoryLabel;
+            document.getElementById('lightbox-title').textContent = item.title;
+            document.getElementById('lightbox-desc').textContent = item.desc;
+            document.getElementById('lightbox-image-container').innerHTML = ARTWORKS[item.artwork];
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function openCustomLightbox(title, categoryLabel, desc, artworkKey) {
+            filteredGalleryList = [{ title, categoryLabel, desc, artwork: artworkKey }];
+            openLightbox(0);
+        }
+
+        function stepLightbox(dir) {
+            if (filteredGalleryList.length <= 1) return;
+            lightboxIndex = (lightboxIndex + dir + filteredGalleryList.length) % filteredGalleryList.length;
+            openLightbox(lightboxIndex);
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        function closeLightboxOnBackdrop(e) {
+            if (e.target.id === 'lightbox-modal') {
+                closeLightbox();
+            }
+        }
+
+        /* -----------------------------------------------------------
+           8. مشغلات الفيديو التفاعلية (Canvas Animation + Tone.js)
+           تعمل بسلاسة تامة في الصفحة الرئيسية وصفحة المعرض المرئي
+        ----------------------------------------------------------- */
+        const homeVideoState = {
+            isPlaying: false,
+            elapsed: 0,
+            duration: 45, // 45 ثانية مقسمة إلى 3 مشاهد
+            audioEnabled: true,
+            synth: null,
+            noteStep: 0
+        };
+
+        const HOME_SCENES = [
+            {
+                title: 'المشهد ١: نشأة الدرعية ووادي حنيفة',
+                subtitle: 'على ضفاف وادي حنيفة الخصيب، تأسست الدرعية عام ١٤٤٦م لتكون منارة حضارية في قلب نجد.'
+            },
+            {
+                title: 'المشهد ٢: التأسيس والوحدة عام ١٧٢٧م',
+                subtitle: 'أرسى الإمام محمد بن سعود دعائم الدولة السعودية الأولى، موحداً الصفوف وناشراً الأمن والاستقرار.'
+            },
+            {
+                title: 'المشهد ٣: قصر سلوى والعمارة النجدية',
+                subtitle: 'شُيّد قصر سلوى في حي الطريف ليكون رمزاً للعمارة الطينية المستدامة ومركزاً للحكم والعلم.'
+            }
+        ];
+
+        function initHeritageAudio() {
+            if (homeVideoState.synth || typeof Tone === 'undefined') return;
+            try {
+                homeVideoState.synth = new Tone.PolySynth(Tone.Synth, {
+                    oscillator: { type: 'triangle' },
+                    envelope: { attack: 0.4, decay: 0.6, sustain: 0.3, release: 1.5 }
+                }).toDestination();
+                homeVideoState.synth.volume.value = -14;
+            } catch (e) {
+                // تجاهل في حال عدم دعم الصوت
+            }
+        }
+
+        function playGentleArabicNote() {
+            if (!homeVideoState.isPlaying || !homeVideoState.audioEnabled || !homeVideoState.synth) return;
+            // مقام الحجاز / البياتي الهادئ
+            const scale = ['D4', 'Eb4', 'F#4', 'G4', 'A4', 'Bb4', 'A4', 'G4', 'F#4', 'D4'];
+            const note = scale[homeVideoState.noteStep % scale.length];
+            homeVideoState.noteStep++;
+            try {
+                homeVideoState.synth.triggerAttackRelease(note, '2n');
+            } catch (e) {}
+        }
+
+        async function toggleHomeVideo() {
+            homeVideoState.isPlaying = !homeVideoState.isPlaying;
+            if (homeVideoState.isPlaying) {
+                if (typeof Tone !== 'undefined' && Tone.context.state !== 'running') {
+                    await Tone.start();
+                }
+                initHeritageAudio();
+                if (homeVideoState.elapsed >= homeVideoState.duration) {
+                    homeVideoState.elapsed = 0;
+                }
+            }
+            updateHomeVideoUI();
+        }
+
+        function skipHomeVideo(delta) {
+            homeVideoState.elapsed = Math.max(0, Math.min(homeVideoState.duration, homeVideoState.elapsed + delta));
+            updateHomeVideoUI();
+        }
+
+        function seekHomeVideo(percent) {
+            homeVideoState.elapsed = (parseFloat(percent) / 100) * homeVideoState.duration;
+            updateHomeVideoUI();
+        }
+
+        function toggleHomeAudio() {
+            homeVideoState.audioEnabled = !homeVideoState.audioEnabled;
+            document.getElementById('home-audio-icon').textContent = homeVideoState.audioEnabled ? '🔊' : '🔇';
+            document.getElementById('home-audio-label').textContent = homeVideoState.audioEnabled ? 'موسيقى تراثية: مفعلة' : 'موسيقى تراثية: صامت';
+        }
+
+        function updateHomeVideoUI() {
+            const centerBtn = document.getElementById('home-video-center-play');
+            const btnIcon = document.getElementById('home-video-btn-icon');
+            const btnText = document.getElementById('home-video-btn-text');
+            const liveDot = document.getElementById('home-video-live-dot');
+
+            if (homeVideoState.isPlaying) {
+                centerBtn.classList.add('hidden');
+                btnIcon.textContent = '⏸';
+                btnText.textContent = 'إيقاف مؤقت';
+                liveDot.classList.add('animate-ping');
+            } else {
+                centerBtn.classList.remove('hidden');
+                btnIcon.textContent = '▶';
+                btnText.textContent = 'تشغيل';
+                liveDot.classList.remove('animate-ping');
+            }
+
+            const secs = Math.floor(homeVideoState.elapsed);
+            document.getElementById('home-video-time-current').textContent = `00:${secs < 10 ? '0' + secs : secs}`;
+            document.getElementById('home-video-seek').value = (homeVideoState.elapsed / homeVideoState.duration) * 100;
+
+            const sceneIdx = Math.min(2, Math.floor((homeVideoState.elapsed / homeVideoState.duration) * 3));
+            document.getElementById('home-video-scene-title').textContent = HOME_SCENES[sceneIdx].title;
+            document.getElementById('home-video-subtitle').textContent = HOME_SCENES[sceneIdx].subtitle;
+        }
+
+        // رسم المشهد المتحرك على Canvas
+        function drawNajdiSceneOnCanvas(canvas, timeSec, sceneIdx, customPalette) {
+            if (!canvas) return;
+            const rect = canvas.getBoundingClientRect();
+            if (rect.width === 0 || rect.height === 0) return;
+
+            if (canvas.width !== Math.floor(rect.width) || canvas.height !== Math.floor(rect.height)) {
+                canvas.width = Math.floor(rect.width);
+                canvas.height = Math.floor(rect.height);
+            }
+
+            const ctx = canvas.getContext('2d');
+            const w = canvas.width;
+            const h = canvas.height;
+
+            // 1. السماء المتدرجة
+            const skyGrad = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+            skyGrad.addColorStop(0, customPalette ? customPalette.sky : '#D8AE78');
+            skyGrad.addColorStop(1, '#F6E7CC');
+            ctx.fillStyle = skyGrad;
+            ctx.fillRect(0, 0, w, h);
+
+            // 2. الشمس المتحركة بلطف
+            const sunX = w * 0.75 - Math.sin(timeSec * 0.15) * (w * 0.08);
+            const sunY = h * 0.24 - Math.cos(timeSec * 0.15) * (h * 0.04);
+            ctx.beginPath();
+            ctx.arc(sunX, sunY, Math.min(w, h) * 0.08, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(255, 240, 200, 0.85)';
+            ctx.fill();
+
+            // 3. جرف طويق والكثبان الخلفية (Parallax)
+            const shift = (timeSec * 12) % w;
+            ctx.fillStyle = '#CFA170';
+            ctx.beginPath();
+            ctx.moveTo(0, h * 0.62);
+            ctx.quadraticCurveTo(w * 0.3, h * 0.52, w * 0.65, h * 0.6);
+            ctx.quadraticCurveTo(w * 0.85, h * 0.64, w, h * 0.56);
+            ctx.lineTo(w, h);
+            ctx.lineTo(0, h);
+            ctx.fill();
+
+            // 4. قصر سلوى وأبراج الدرعية في المنتصف
+            const wallColor = customPalette ? customPalette.ground : '#B06A3E';
+            const darkWall = '#854925';
+            const baseH = h * 0.74;
+            const zoom = 1 + Math.sin(timeSec * 0.4) * 0.03;
+
+            ctx.save();
+            ctx.translate(w / 2, baseH);
+            ctx.scale(zoom, zoom);
+            ctx.translate(-w / 2, -baseH);
+
+            // البرج الرئيسي
+            const bW = w * 0.26;
+            const bH = h * 0.42;
+            const bX = w * 0.37;
+            const bY = baseH - bH;
+
+            ctx.fillStyle = wallColor;
+            ctx.fillRect(bX, bY, bW, bH);
+
+            // ظل جانبي
+            ctx.fillStyle = darkWall;
+            ctx.fillRect(bX + bW, bY + 12, bW * 0.14, bH - 12);
+
+            // شرفات مثلثة أعلى القصر
+            ctx.fillStyle = wallColor;
+            const teeth = 8;
+            const toothW = bW / teeth;
+            for (let i = 0; i < teeth; i++) {
+                ctx.beginPath();
+                ctx.moveTo(bX + i * toothW, bY);
+                ctx.lineTo(bX + (i + 0.5) * toothW, bY - 14);
+                ctx.lineTo(bX + (i + 1) * toothW, bY);
+                ctx.fill();
+            }
+
+            // فرجات مثلثة مضيئة دافئة
+            ctx.fillStyle = '#331D11';
+            for (let row = 0; row < 2; row++) {
+                for (let col = 0; col < 4; col++) {
+                    const fx = bX + bW * (0.18 + col * 0.21);
+                    const fy = bY + bH * (0.28 + row * 0.24);
+                    ctx.beginPath();
+                    ctx.moveTo(fx - 7, fy);
+                    ctx.lineTo(fx, fy - 13);
+                    ctx.lineTo(fx + 7, fy);
+                    ctx.fill();
+                }
+            }
+
+            // حزام جصي أبيض
+            ctx.fillStyle = '#F7F3EB';
+            ctx.fillRect(bX, bY + bH * 0.62, bW, 5);
+
+            // مباني مجاورة
+            ctx.fillStyle = '#9E5A32';
+            ctx.fillRect(bX - bW * 0.55, baseH - bH * 0.72, bW * 0.5, bH * 0.72);
+            ctx.fillRect(bX + bW * 1.16, baseH - bH * 0.68, bW * 0.52, bH * 0.68);
+
+            ctx.restore();
+
+            // 5. واحة وادي حنيفة الخضراء
+            ctx.fillStyle = customPalette ? customPalette.accent : '#4D5D3B';
+            ctx.fillRect(0, baseH, w, h - baseH);
+
+            // أشجار نخيل تتمايل مع النسيم
+            const sway = Math.sin(timeSec * 2) * 5;
+            const drawPalm = (px, py, scale) => {
+                ctx.save();
+                ctx.translate(px, py);
+                ctx.scale(scale, scale);
+                ctx.strokeStyle = '#5C3A1E';
+                ctx.lineWidth = 6;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.quadraticCurveTo(sway * 0.5, -45, sway, -85);
+                ctx.stroke();
+
+                ctx.strokeStyle = '#384729';
+                ctx.lineWidth = 4;
+                for (let a = -2; a <= 2; a++) {
+                    ctx.beginPath();
+                    ctx.moveTo(sway, -85);
+                    ctx.quadraticCurveTo(sway + a * 22, -105, sway + a * 34, -75);
+                    ctx.stroke();
+                }
+                ctx.restore();
+            };
+
+            drawPalm(w * 0.14, baseH + 22, 1.05);
+            drawPalm(w * 0.22, baseH + 35, 0.85);
+            drawPalm(w * 0.82, baseH + 28, 1.0);
+            drawPalm(w * 0.89, baseH + 40, 0.8);
+
+            // 6. ذرات رمل ذهبية خفيفة في الهواء
+            ctx.fillStyle = 'rgba(255, 236, 190, 0.45)';
+            for (let p = 0; p < 14; p++) {
+                const px = ((p * 73 + shift * 1.4) % w);
+                const py = h * 0.2 + ((p * 41 + Math.sin(timeSec + p) * 18) % (h * 0.6));
+                ctx.beginPath();
+                ctx.arc(px, py, 2, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // حالة المشغل الوثائقي في الصفحة الرابعة
+        const docVideoState = {
+            chapterIdx: 0,
+            isPlaying: true,
+            progress: 0
+        };
+
+        function selectDocChapter(idx) {
+            docVideoState.chapterIdx = idx;
+            docVideoState.progress = 0;
+            docVideoState.isPlaying = true;
+            updateDocControls();
+            renderMediaPage();
+        }
+
+        function toggleDocPlay() {
+            docVideoState.isPlaying = !docVideoState.isPlaying;
+            updateDocControls();
+        }
+
+        function restartDocChapter() {
+            docVideoState.progress = 0;
+            docVideoState.isPlaying = true;
+            updateDocControls();
+        }
+
+        function updateDocControls() {
+            const btn = document.getElementById('doc-play-btn');
+            if (btn) {
+                btn.textContent = docVideoState.isPlaying ? '⏸ إيقاف مؤقت' : '▶ متابعة التشغيل';
+            }
+        }
+
+        /* -----------------------------------------------------------
+           9. حلقة التحديث الرئيسية (Animation Loop) والتهيئة
+        ----------------------------------------------------------- */
+        let lastTimestamp = 0;
+        let audioTickAccumulator = 0;
+
+        function mainAnimationLoop(timestamp) {
+            if (!lastTimestamp) lastTimestamp = timestamp;
+            const dt = (timestamp - lastTimestamp) / 1000;
+            lastTimestamp = timestamp;
+
+            // تحديث مشغل الصفحة الرئيسية
+            if (homeVideoState.isPlaying) {
+                homeVideoState.elapsed += dt;
+                audioTickAccumulator += dt;
+                if (audioTickAccumulator >= 1.2) {
+                    audioTickAccumulator = 0;
+                    playGentleArabicNote();
+                }
+                if (homeVideoState.elapsed >= homeVideoState.duration) {
+                    homeVideoState.elapsed = homeVideoState.duration;
+                    homeVideoState.isPlaying = false;
+                }
+                updateHomeVideoUI();
+            }
+
+            if (currentPage === 'home') {
+                const homeCanvas = document.getElementById('home-video-canvas');
+                const sceneIdx = Math.min(2, Math.floor((homeVideoState.elapsed / homeVideoState.duration) * 3));
+                drawNajdiSceneOnCanvas(homeCanvas, homeVideoState.elapsed + timestamp * 0.0004, sceneIdx, null);
+            }
+
+            // تحديث المشغل الوثائقي في صفحة المعرض المرئي
+            if (currentPage === 'media') {
+                if (docVideoState.isPlaying) {
+                    docVideoState.progress += dt * 4.5; // ~22 ثانية للفصل
+                    if (docVideoState.progress >= 100) {
+                        docVideoState.progress = 0;
+                        docVideoState.chapterIdx = (docVideoState.chapterIdx + 1) % DOC_CHAPTERS.length;
+                        renderMediaPage();
+                    }
+                    const bar = document.getElementById('doc-progress-bar');
+                    if (bar) bar.style.width = `${docVideoState.progress}%`;
+                }
+                const docCanvas = document.getElementById('doc-video-canvas');
+                const ch = DOC_CHAPTERS[docVideoState.chapterIdx];
+                drawNajdiSceneOnCanvas(docCanvas, timestamp * 0.001, docVideoState.chapterIdx, ch.palette);
+            }
+
+            requestAnimationFrame(mainAnimationLoop);
+        }
+
+        window.onload = function () {
+            // حقن الرسومات في الصفحة الرئيسية
+            document.getElementById('hero-artwork-container').innerHTML = ARTWORKS.salwaPalace;
+            document.getElementById('card-thumb-timeline').innerHTML = ARTWORKS.wadiHanifah;
+            document.getElementById('card-thumb-architecture').innerHTML = ARTWORKS.najdiArchDetails;
+            document.getElementById('card-thumb-society').innerHTML = ARTWORKS.najdiMajlis;
+            document.getElementById('card-thumb-media').innerHTML = ARTWORKS.manuscripts;
+
+            // تهيئة محتوى الصفحات الأربع
+            renderTimelinePage();
+            renderArchitecturePage();
+            renderSocietyPage();
+            renderMediaPage();
+
+            // تفعيل الصفحة الرئيسية في شريط التنقل
+            navigateTo('home');
+
+            // بدء حلقة الرسوم المتحركة
+            requestAnimationFrame(mainAnimationLoop);
+        };
+    </script>
+</body>
+</html>
